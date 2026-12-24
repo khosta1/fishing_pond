@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<title>Pond</title>
+<title>Heron's Pond</title>
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#241713">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Pond">
+<meta name="apple-mobile-web-app-title" content="Heron's Pond">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.json">
 <link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
@@ -46,8 +46,8 @@ button { font: inherit; font-weight: bold; color: #241713; background: #f5e6c2; 
 {
 const FR = (navigator.language || '').startsWith('fr');
 const WORDS = {
-	en: { home: 'To play full screen and keep your save, tap Share, then "Add to Home Screen", and open Pond from there.', play: 'PLAY HERE', hold: 'Hold the picture to save it.', back: 'BACK', turn: 'Turn your phone upright to play.', bad: 'Pond could not start.', old: 'This browser is too old for Pond. It is missing:' },
-	fr: { home: 'Pour jouer en plein écran et garder ta partie, touche Partager, puis « Sur l’écran d’accueil », et ouvre Pond depuis là.', play: 'JOUER ICI', hold: 'Reste appuyé sur l’image pour l’enregistrer.', back: 'RETOUR', turn: 'Remets ton téléphone droit pour jouer.', bad: 'Pond n’a pas pu démarrer.', old: 'Ce navigateur est trop ancien pour Pond. Il lui manque :' },
+	en: { home: 'To play full screen and keep your save, tap Share, then "Add to Home Screen", and open Heron\'s Pond from there.', play: 'PLAY HERE', hold: 'Hold the picture to save it.', back: 'BACK', turn: 'Turn your phone upright to play.', bad: 'Heron\'s Pond could not start.', old: 'This browser is too old for Heron\'s Pond. It is missing:' },
+	fr: { home: 'Pour jouer en plein écran et garder ta partie, touche Partager, puis « Sur l’écran d’accueil », et ouvre Heron\'s Pond depuis là.', play: 'JOUER ICI', hold: 'Reste appuyé sur l’image pour l’enregistrer.', back: 'RETOUR', turn: 'Remets ton téléphone droit pour jouer.', bad: 'Heron\'s Pond n’a pas pu démarrer.', old: 'Ce navigateur est trop ancien pour Heron\'s Pond. Il lui manque :' },
 };
 const say = WORDS[FR ? 'fr' : 'en'];
 const $ = id => document.getElementById(id);
@@ -90,7 +90,7 @@ window.pondPhoto = (b64, file, lang) => {
 };
 photo.querySelector('button').onclick = () => { photo.hidden = true; canvas.focus(); };
 
-const CONFIG = {"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":4649448,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const CONFIG = {"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":4649160,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const engine = new Engine(CONFIG);
 const missing = Engine.getMissingFeatures({ threads: false });
 function fail(text) { $('bar').hidden = true; load.hidden = false; note.textContent = text; }

@@ -1,4 +1,4 @@
-# Pond
+# Heron's Pond
 
 A cozy pixel fishing game, playable in the browser: https://khosta1.github.io/fishing_pond/
 

@@ -1,2 +1,2 @@
-{"name": "Pond", "short_name": "Pond", "start_url": "./", "scope": "./", "display": "standalone", "orientation": "portrait", "background_color": "#241713", "theme_color": "#241713",
+{"name": "Heron's Pond", "short_name": "Heron's Pond", "start_url": "./", "scope": "./", "display": "standalone", "orientation": "portrait", "background_color": "#241713", "theme_color": "#241713",
  "icons": [{"src": "index.apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}]}
